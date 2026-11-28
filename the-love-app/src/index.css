@@ -1,5 +1,11 @@
 :root {
   --bg: #FFF6F0;
+  --card: #FFFFFF;
+  --primary: #C94A36;
+  --accent: #FFB59E;
+  --text: #2E2220;
+  --muted: #7D6B67;
+  --positive: #177E64;
 }
 
 * {
