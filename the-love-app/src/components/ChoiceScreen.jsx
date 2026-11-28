@@ -2,14 +2,14 @@ function ChoiceScreen() {
   return (
     <div>
       <h2>Who do you want to meet?</h2>
-      <button>Women</button>
-      <button>Men</button>
-      <button>Everyone</button>
+      <button onClick={() => onChoose('Women')}>Women</button>
+      <button onClick={() => onChoose('Men')}>Men</button>
+      <button onClick={() => onChoose('Everyone')}>Everyone</button>
 
       <h2>How long?</h2>
-      <button>3 minutes</button>
-      <button>4 minutes</button>
-      <button>5 minutes</button>
+      <button onClick={() => onChoose('3')}>3 minutes</button>
+      <button onClick={() => onChoose('4')}>4 minutes</button>
+      <button onClick={() => onChoose('5')}>5 minutes</button>
     </div>
   )
 }
