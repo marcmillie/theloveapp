@@ -60,7 +60,7 @@ button {
   cursor: pointer;
 }
 
-@media (maxwidth: 600px) {
+@media (max-width: 600px) {
   button {
     width: 100%;
     margin: 4px 0;
