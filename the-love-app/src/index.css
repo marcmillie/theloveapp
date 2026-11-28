@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
 :root {
   --bg: #FFF6F0;
   --card: #FFFFFF;
@@ -6,6 +8,10 @@
   --text: #2E2220;
   --muted: #7D6B67;
   --positive: #177E64;
+  --radius: 16px;
+  --shadow: 0 8px 24px rgba(46, 34, 32, 0.08);
+  --font-body: 'Plus Jakarta Sans', system-ui ,sans-serif;
+  --font-display: 'DM Serif Display', serif;
 }
 
 * {
@@ -15,8 +21,15 @@
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: system-ui, sans-serif;
+  font-family: var(--font-body);
   margin: 0;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
 }
 
 .video-box {
