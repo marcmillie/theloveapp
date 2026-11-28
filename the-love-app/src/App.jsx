@@ -48,7 +48,7 @@ function App() {
       {screen === 'match' && (
         <MatchScreen
           key={person.id}
-          person={people}
+          person={person}
           minutes={minutes}
           onFriend={handleFriend}
           onNext={handleNext}
