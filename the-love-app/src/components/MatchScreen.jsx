@@ -7,7 +7,7 @@ function MatchScreen ({ person, minutes }) {
     if (secondsLeft <= 0) return
 
     const timer = setInterval(() => {
-      setSecondsLefts((s) => s - 1)
+      setSecondsLeft((s) => s - 1)
     }, 1000)
 
     return () => clearInterval(timer)
