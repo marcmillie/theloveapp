@@ -25,7 +25,32 @@ function App() {
 
   return (
     <div className="page">
-      <h1>The Love App</h1>
+      <header className="header">
+        <span className="logo">The Love App</span>
+        <nav className="nav">
+          <span>Try the Room</span>
+          <span>How it works</span>
+          <span>Safety Shield</span>
+        </nav>
+        <button>Start a round</button>
+      </header>
+
+      <section className="hero">
+        <span className="pill"> Concept demo fictional people, simulated video</span>
+        <h1>Five minutes. <em>One real conversation.</em></h1>
+        <p>Pick who you want to meet, have a real 3-5 minute video date, then add them as a friend or move on. No swiping, no endless texting.</p>
+        <div>
+          <button>Start a round</button>
+          <button>How it work</button>
+        </div>
+
+        <div className="hero-card">
+          <div className="avatar">M</div>
+          <h2>Maya, 28 - Tampa</h2>
+          <p>Loves live music and Sunday brunch.</p>
+          <p>● LIVE &nbsp; 🛡️ Shield on &nbsp; 3:42 LEFT IN ROUND</p>
+        </div>
+      </section>
       <p>Video speed dating - 3 to 5 minutes, then Friends or Next.</p>
 
       {screen === 'choice' && (
