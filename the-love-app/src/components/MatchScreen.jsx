@@ -21,15 +21,15 @@ function MatchScreen ({ person, minutes, onFriend, onNext }) {
 
   return (
     <div className="card profile-card">
-      <div>
-        <h2>You're matched with {person.name}, {person.age}</h2>
+      <div className="profile-avatar">{person.name[0]}</div>
+        <h2>{person.name}, {person.age} - {person.city}</h2>
         <p>{person.bio}</p>
         <div className="tag-row">
           {person.tags.map((tag) => (
-
             <span key={tag} className="tag">{tag}</span>
           ))}
         </div>
+
         <VideoCall person={person} time={time} />
         <SafetyShield onBlock={onNext} />
         <p>Time left: {time}</p>
@@ -39,7 +39,6 @@ function MatchScreen ({ person, minutes, onFriend, onNext }) {
             <button onClick={onNext}>Next person</button>
           </div>
         )}
-      </div>
     </div>
   )
 }
