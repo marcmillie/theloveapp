@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import VideoCall from './VideoCall'
 
 function MatchScreen ({ person, minutes, onFriend, onNext }) {
   const [secondsLeft, setSecondsLeft] = useState(minutes * 60)
@@ -21,6 +22,7 @@ function MatchScreen ({ person, minutes, onFriend, onNext }) {
     <div>
       <h2>You're matched with {person.name}, {person.age}</h2>
       <p>{person.bio}</p>
+      <VideoCall person={person} time={time} />
       <p>Time left: {time}</p>
       {secondsLeft <= 0 && (
         <div>
