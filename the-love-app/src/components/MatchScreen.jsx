@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 
-function MatchScreen ({ person, minutes }) {
+function MatchScreen ({ person, minutes, onFriend, onNext }) {
   const [secondsLeft, setSecondsLeft] = useState(minutes * 60)
 
   useEffect(() => {
@@ -22,7 +22,13 @@ function MatchScreen ({ person, minutes }) {
       <h2>You're matched with {person.name}, {person.age}</h2>
       <p>{person.bio}</p>
       <p>Time left: {time}</p>
-      {secondsLeft <= 0 && <p>Time's up!</p>}
+      {secondsLeft <= 0 && (
+        <div>
+          <button onClick={onFriend}>Add as friend</button>
+          <button onClick={onNext}>Next person</button>
+        </div>
+      )}
+
     </div>
   )
 }

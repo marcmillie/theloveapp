@@ -7,6 +7,21 @@ function App() {
   const [choice, setChoice] = useState(null)
   const [minutes, setMinutes] = useState(3)
   const [screen, setScreen] = useState('choice')
+  const [currentIndex, setCurrentIndex] = useState(0)
+  const [friends, setFriends] = useState([])
+
+  const person = people[currentIndex]
+
+  function handleNext() {
+    setCurrentIndex((i) => (i + 1) % people.length)
+  }
+
+  function handleFriend() {
+    if (!friends.find((f) => f.id === person.id)) {
+      setFriends([...friends, person])
+    }
+    handleNext()
+  }
 
   return (
     <div>
@@ -32,9 +47,16 @@ function App() {
 
       {screen === 'match' && (
         <MatchScreen
-          person={people[0]}
+          key={person.id}
+          person={people}
           minutes={minutes}
+          onFriend={handleFriend}
+          onNext={handleNext}
         />
+      )}
+
+      {friends.length > 0 && (
+        <p>Your friends tonight: {friends.map((f) => f.name).join(', ')}</p>
       )}
           
     </div>
