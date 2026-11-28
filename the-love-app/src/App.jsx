@@ -21,7 +21,7 @@ function App() {
             minutes={minutes}
             onChooseMinutes={setMinutes}
           />
-          < button 
+          <button 
            onClick={() => setScreen('match')}
             disabled={!choice}
           >
