@@ -9,6 +9,7 @@ function App() {
   const [screen, setScreen] = useState('choice')
   const [currentIndex, setCurrentIndex] = useState(0)
   const [friends, setFriends] = useState([])
+  const [violation, setViolation] = useState(false);
 
   const person = people[currentIndex]
 
@@ -21,6 +22,12 @@ function App() {
       setFriends([...friends, person])
     }
     handleNext()
+  }
+
+  const handleMeet = (p) => {
+    setCurrentIndex(people.findIndex((x) => x.id === p.id));
+    setScreen('match');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   return (
@@ -110,7 +117,7 @@ function App() {
               <img className="profile-avatar" src={p.image} alt={p.name} />
               <h3>{p.name}, {p.age} - {p.city}</h3>
               <p>{p.bio}</p>
-              <button>Meet {p.name} in the room</button>
+              <button onClick={() => handleMeet(p)}>Meet {p.name} in the room</button>
             </div>  
           ))}
         </div>
@@ -119,7 +126,13 @@ function App() {
       <section className="shield-section">
         <h2>🛡️ Safety Shield</h2>
         <p>18+ only. Simulated on-device scanning. Instant cut if rules are broken. Report or block any time - no nudity, no harassment.</p>
-        <button>Simulate a Violation</button>
+        <button onClick={() => setViolation(true)}>Simulate a Violation</button>
+        {violation && (
+          <div className="violation-box">
+            <p>⛔Shield blocked this feed - violation detected. Feed cut, person reported.</p>
+            <button onClick={() => setViolation(false)}>Reset demo</button>
+          </div>
+        )}
       </section>
 
       <section className="section" style={{ textAlign: 'center'}}>
