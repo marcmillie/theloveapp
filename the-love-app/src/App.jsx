@@ -46,7 +46,7 @@ function App() {
           <span>How it works</span>
           <span>Safety Shield</span>
         </nav>
-        <button>Start a round</button>
+        <button onClick={handleStart}>Start a round</button>
       </header>
 
       <section className="hero">
@@ -144,7 +144,7 @@ function App() {
 
       <section className="section" style={{ textAlign: 'center'}}>
         <h2>Less swiping. More talking.</h2>
-        <button onClick={handleStart}>Start a round</button>
+        <button>Start a round</button>
       </section>
     </div>
   )
