@@ -83,7 +83,49 @@ function App() {
       {friends.length > 0 && (
         <p>Your friends tonight: {friends.map((f) => f.name).join(', ')}</p>
       )}
-          
+      
+      <section className="section">
+        <h2>How a night on The Love App works</h2>
+        <div className="steps-grid">
+          <div className="step-card">
+            <h3>1. Pick who to meet</h3>
+            <p>Choose Women, Men, or Everyone, and pick a 3, 4, or 5-minute round.</p>
+          </div>
+          <div className="step-card">
+            <h3>2. Have a video date</h3>
+            <p>Talk for real, with an icebreaker to get you started and a timer keeping it honest.</p>
+          </div>
+          <div className="step-card">
+            <h3>3. Friend or Next</h3>
+            <p>When time's up, add them as a friend or move on to the next person.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <h2>In tonight's line-up</h2>
+        <div className="lineup-grid">
+          {people.map((p) => (
+            <div key={p.id} className="lineup-card">
+              <div className="profile-avatar">{p.name[0]}</div>
+              <h3>{p.name}, {p.age} - {p.city}</h3>
+              <p>{p.bio}</p>
+              <button>Meet {p.name} in the room</button>
+            </div>  
+          ))}
+        </div>
+      </section>
+
+      <section className="shield-section">
+        <h2>🛡️ Safety Shield</h2>
+        <p>18+ only. Simulated on-device scanning. Instant cut if rules are broken. Report or block any time - no nudity, no harassment.</p>
+        <button>Simulate a Violation</button>
+      </section>
+
+      <section className="section" style={{ textAlign: 'center'}}>
+        <h2>Less swiping. More talking.</h2>
+        <button>Start a round</button>
+      </section>
     </div>
   )
 }

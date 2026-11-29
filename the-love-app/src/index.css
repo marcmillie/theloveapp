@@ -222,6 +222,7 @@ button {
   font-size: 48px;
   font-weight: 800;
   margin: 0 auto 16px;
+  object-fit: cover;
  }
 
  .tag-row {
@@ -237,4 +238,36 @@ button {
   font-size: 13px;
   padding: 6px 12px;
   border-radius: 20px;
+ }
+
+ .section {
+  margin-top: 48px;
+ }
+
+ .step-grid, .lineup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+ }
+
+ .step-card, .lineup-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+ }
+
+ .shield-section {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+ }
+
+ @media (max-width: 600px) {
+  .step-grid, .lineup-grid {
+    grid-template-columns: 1fr;
+  }
  }

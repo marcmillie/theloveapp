@@ -21,7 +21,7 @@ function MatchScreen ({ person, minutes, onFriend, onNext }) {
 
   return (
     <div className="card profile-card">
-      <div className="profile-avatar">{person.name[0]}</div>
+      <img className="profile-avatar" src={person.image} alt={person.name} />
         <h2>{person.name}, {person.age} - {person.city}</h2>
         <p>{person.bio}</p>
         <div className="tag-row">
