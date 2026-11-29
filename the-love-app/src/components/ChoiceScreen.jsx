@@ -1,6 +1,6 @@
 function ChoiceScreen({ choice, onChoose, minutes, onChooseMinutes }) {
   return (
-    <div className="room">
+    <div className="room" id="room">
       <div className="shield-banner">🛡️ Safety Shield is always on</div>
 
       <h2>Who do you want to meet?</h2>

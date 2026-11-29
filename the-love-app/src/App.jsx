@@ -30,6 +30,13 @@ function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  const handleStart = () => {
+    setScreen('choice');
+    setTimeout(() => {
+      document.getElementById('room')?.scrollIntoView({ behavior: 'smooth'});
+    }, 0);
+  }
+
   return (
     <div className="page">
       <header className="header">
@@ -137,7 +144,7 @@ function App() {
 
       <section className="section" style={{ textAlign: 'center'}}>
         <h2>Less swiping. More talking.</h2>
-        <button>Start a round</button>
+        <button onClick={handleStart}>Start a round</button>
       </section>
     </div>
   )
