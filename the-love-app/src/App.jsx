@@ -54,7 +54,7 @@ function App() {
         <h1>Five minutes. <em>One real conversation.</em></h1>
         <p>Pick who you want to meet, have a real 3-5 minute video date, then add them as a friend or move on. No swiping, no endless texting.</p>
         <div>
-          <button>Start a round</button>
+          <button onClick={handleStart}>Start a round</button>
           <button>How it work</button>
         </div>
 
@@ -144,7 +144,7 @@ function App() {
 
       <section className="section" style={{ textAlign: 'center'}}>
         <h2>Less swiping. More talking.</h2>
-        <button>Start a round</button>
+        <button onClick={handleStart}>Start a round</button>
       </section>
     </div>
   )
