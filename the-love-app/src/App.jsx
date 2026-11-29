@@ -107,7 +107,7 @@ function App() {
         <div className="lineup-grid">
           {people.map((p) => (
             <div key={p.id} className="lineup-card">
-              <img className="profile-avatar" src={p.name} alt={p.name} />
+              <img className="profile-avatar" src={p.image} alt={p.name} />
               <h3>{p.name}, {p.age} - {p.city}</h3>
               <p>{p.bio}</p>
               <button>Meet {p.name} in the room</button>
